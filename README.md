@@ -11,11 +11,11 @@
 
 # 💻 Pedro Paulo
 
-**`Desenvolvedor Back-end | Java`**
+**`Desenvolvedor Back-end Java | Spring Boot`**
 
-Desenvolvedor back-end em formação em Ciência da Computação (UDF), com experiência em C#/.NET, APIs REST e bancos de dados. Comecei com JavaScript e Node.js e hoje foco na construção de sistemas escaláveis e robustos.
+Desenvolvedor back-end e graduando em Ciência da Computação (UDF), focado no desenvolvimento de APIs REST e aplicações robustas e escaláveis com Java e Spring Boot.
 
-Sempre em evolução, buscando soluções mais limpas e eficientes 🚀
+Experiência prática com arquitetura de aplicações, JPA/Hibernate, bancos de dados relacionais, Docker e Tomcat, aplicando boas práticas de engenharia de software, código limpo e separação de responsabilidades.
 
 <p align="left">
     <a href="https://github.com/PedroPaulo-exe">
