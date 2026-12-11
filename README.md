@@ -11,11 +11,11 @@
 
 # 💻 Pedro Paulo
 
-**`Desenvolvedor Back-end Java | Spring Boot`**
+**`Desenvolvedor Full Stack Júnior | Java · Spring Boot · Kafka · SQL · APIs REST · JUnit`**
 
-Desenvolvedor back-end e graduando em Ciência da Computação (UDF), focado no desenvolvimento de APIs REST e aplicações robustas e escaláveis com Java e Spring Boot.
+Desenvolvedor back-end Java, com foco em Spring Boot e mensageria, e graduando em Ciência da Computação (UDF). Na Infraero, atuo no desenvolvimento e manutenção de sistemas em Java e .NET, com experiência em manutenção e evolução de código legado.
 
-Experiência prática com arquitetura de aplicações, JPA/Hibernate, bancos de dados relacionais, Docker e Tomcat, aplicando boas práticas de engenharia de software, código limpo e separação de responsabilidades.
+Experiência prática com APIs REST, Spring Data JPA/Hibernate, PostgreSQL, Apache Kafka para comunicação assíncrona entre serviços, testes com JUnit e Docker, aplicando boas práticas de engenharia de software, código limpo e separação de responsabilidades.
 
 <p align="left">
     <a href="https://github.com/PedroPaulo-exe">
