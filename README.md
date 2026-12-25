@@ -2,7 +2,7 @@
 <div align="center">
  
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=236AD3&center=true&vCenter=true&width=600&lines=Back-end+Developer+%E2%98%95;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%8E%93;APIs+REST+%7C+Java+%7C+.NET+%F0%9F%9A%80;Sempre+em+evolu%C3%A7%C3%A3o+%F0%9F%92%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1000&color=236AD3&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%E2%98%95;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%8E%93;APIs+REST+%7C+Java+%7C+.NET+%F0%9F%9A%80;Sempre+em+evolu%C3%A7%C3%A3o+%F0%9F%92%A1" alt="Typing SVG" />
 </a>
  
 </div>
@@ -13,7 +13,7 @@
  
 **`Desenvolvedor Full Stack Júnior | Java · Spring Boot · Kafka · SQL · APIs REST · JUnit`**
  
-Desenvolvedor back-end Java, com foco em Spring Boot e mensageria, e graduando em Ciência da Computação (UDF). Na Infraero, atuo no desenvolvimento e manutenção de sistemas em Java e .NET, com experiência em manutenção e evolução de código legado.
+Desenvolvedor Full-Stack Java, com foco em Spring Boot e mensageria, e graduando em Ciência da Computação (UDF). Na Infraero, atuo no desenvolvimento e manutenção de sistemas em Java e .NET, com experiência em manutenção e evolução de código legado.
  
 Experiência prática com APIs REST, Spring Data JPA/Hibernate, PostgreSQL, Apache Kafka para comunicação assíncrona entre serviços, testes com JUnit e Docker, aplicando boas práticas de engenharia de software, código limpo e separação de responsabilidades.
  
@@ -104,7 +104,7 @@ Experiência prática com APIs REST, Spring Data JPA/Hibernate, PostgreSQL, Apac
 
 Desenvolvedor Full Stack Júnior | Java · Spring Boot · Kafka · SQL · APIs REST · JUnit
 
-Desenvolvedor back-end Java, com foco em Spring Boot e mensageria, e graduando em Ciência da Computação (UDF). Na Infraero, atuo no desenvolvimento e manutenção de sistemas em Java e .NET, com experiência em manutenção e evolução de código legado.
+Desenvolvedor Full-Stack Java, com foco em Spring Boot e mensageria, e graduando em Ciência da Computação (UDF). Na Infraero, atuo no desenvolvimento e manutenção de sistemas em Java e .NET, com experiência em manutenção e evolução de código legado.
 
 Experiência prática com APIs REST, Spring Data JPA/Hibernate, PostgreSQL, Apache Kafka para comunicação assíncrona entre serviços, testes com JUnit e Docker, aplicando boas práticas de engenharia de software, código limpo e separação de responsabilidades.
 
